@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Islamic Smart Calendar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 10px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 { text-align:center; }
+    .row { display:flex; justify-content:space-between; padding:5px 0; }
+    .btn {
+      background:#0a8f08;
+      color:white;
+      padding:10px;
+      border:none;
+      width:100%;
+      border-radius:5px;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>🕌 Islamic Smart Calendar</h2>
+
+<div class="card">
+  <b>Today</b>
+  <div id="engDate"></div>
+  <div id="banglaDate"></div>
+  <div id="hijriDate"></div>
+</div>
+
+<div class="card">
+  <b>🕋 Prayer Time (Dhaka)</b>
+  <div class="row"><span>Fajr</span><span id="fajr"></span></div>
+  <div class="row"><span>Dhuhr</span><span id="dhuhr"></span></div>
+  <div class="row"><span>Asr</span><span id="asr"></span></div>
+  <div class="row"><span>Maghrib</span><span id="maghrib"></span></div>
+  <div class="row"><span>Isha</span><span id="isha"></span></div>
+</div>
+
+<div class="card">
+  <b>🌙 Ramadan</b>
+  <div class="row"><span>Sehri End</span><span id="sehri"></span></div>
+  <div class="row"><span>Iftar</span><span id="iftar"></span></div>
+</div>
+
+<div class="card">
+  <button class="btn" onclick="changeLocation()">Change Location</button>
+</div>
+
+<script async="async" data-cfasync="false" src="https://pl28506759.effectivegatecpm.com/d03e7cfc35f5d9d73f5734f1d0c688d1/invoke.js"></script>
+<div id="container-d03e7cfc35f5d9d73f5734f1d0c688d1"></div>
+</div>
+
+<script>
+  // Date
+  let today = new Date();
+  document.getElementById("engDate").innerHTML =
+    "English: " + today.toDateString();
+
+  document.getElementById("banglaDate").innerHTML =
+    "Bangla: ৫ মাঘ ১৪৩২";
+
+  document.getElementById("hijriDate").innerHTML =
+    "Hijri: ১৯ রমজান ১৪৪৭";
+
+  // Sample Prayer Time (Auto API পরে বসানো যাবে)
+  document.getElementById("fajr").innerHTML = "4:30 AM";
+  document.getElementById("dhuhr").innerHTML = "12:15 PM";
+  document.getElementById("asr").innerHTML = "4:20 PM";
+  document.getElementById("maghrib").innerHTML = "6:10 PM";
+  document.getElementById("isha").innerHTML = "7:30 PM";
+
+  document.getElementById("sehri").innerHTML = "4:10 AM";
+  document.getElementById("iftar").innerHTML = "6:10 PM";
+
+  function changeLocation(){
+    alert("Location change feature coming soon!");
+  }
+</script>
+
+</body>
+</html>
